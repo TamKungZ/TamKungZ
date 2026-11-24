@@ -57,6 +57,7 @@ I like small, focused software with as little unnecessary complexity as possible
 | **[WinFreezeTrace](https://github.com/TamKungZ/WinFreezeTrace)** | Windows background monitor for capturing system performance data around freezes, hangs, storage stalls, and unexplained system slowdowns |
 | **[STOW](https://github.com/TamKungZ/STOW)** | An experimental archive format and a library to read and write it |
 | **[SnowsUtil](https://github.com/NowsMC/SnowsUtil)** | Low-allocation Java utility library |
+| **[R1999 Translator](https://github.com/TamKungZ/Reverse1999SubTranslator)** | Reverse: 1999 PC client realtime translator overlay (TH, ID, VI) |
 
 <details>
 <summary><b>More projects</b></summary>
