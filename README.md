@@ -51,12 +51,12 @@ I like small, focused software with as little unnecessary complexity as possible
 | **[JLayer Custom](https://mvnrepository.com/artifact/me.tamkungz/jlayer-custom)** | Improved Java MP3 decoder with VBR fixes |
 | **[ImageMerge](https://github.com/TamKungZ/ImageMergePy)** | GUI utility for merging images and videos from multiple folders |
 | **[PinFetch](https://apify.com/tamkungz/pinfetch)** | Bulk downloader and scraper for public Pinterest boards |
-| **[Kitsune 2D Engine](https://github.com/TamKungZ/KitsuneEngine)** (Abandoned) | Lightweight engine for RPG, visual novel, and MMO-style projects. Continued as Mizu Engine, a pure-Rust engine |
 | **[rsecord](https://github.com/TamKungZ/rsecord)** | A lightweight, cross-platform screen recorder |
 | **[ImageMergePy](https://github.com/TamKungZ/ImageMergePy)** | A photo and video organizer to merge files from multiple folders, find duplicate images and videos, and batch rename media with clean, sequential filenames |
 | **[madeitpx](https://github.com/TamKungZ/madeitpx)** | Converts images into pixel art with a limited color palette. Pick your output size and number of colors, and it handles the rest |
 | **[WinFreezeTrace](https://github.com/TamKungZ/WinFreezeTrace)** | Windows background monitor for capturing system performance data around freezes, hangs, storage stalls, and unexplained system slowdowns |
 | **[STOW](https://github.com/TamKungZ/STOW)** | An experimental archive format and a library to read and write it |
+| **[SnowsUtil](https://github.com/NowsMC/SnowsUtil)** | Low-allocation Java utility library |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -71,6 +71,7 @@ I like small, focused software with as little unnecessary complexity as possible
 | **[SideGate](https://dev.tamkungz.me/projects/sidegate/)** | Controlled side entrance while retaining Online-Mode |
 | **[Nows Loader](https://nows.space/)** | A Minecraft Java mod loader and stable wrapper layer that sits between your mod and Minecraft |
 | **[DX12MC](https://github.com/TamKungZ/DX12MC)** | Client-side Fabric mod that routes selected Minecraft Java rendering work through Direct3D 12 using bgfx |
+| **[Tube](https://github.com/NowsMC/Tube)** | Tube uses Minestom as its server engine, with its own worlds, survival systems, plugin API, and server management |
 | **[Chef's Workbench](https://github.com/TamKungZ/ChefWorkbench-MinecraftMod)** | Build a functional Minecraft kitchen to cook, fry, bake, steam, and boil food with specialized cooking stations |
 | **[SignalsLib](https://gitea.com/TamKungZ/signals-mc)** | A tiny Java signal/event library with optional Bukkit/Spigot, Folia, BungeeCord/Waterfall and Velocity integration, backed by [GEB](https://central.sonatype.com/artifact/foo.zaaarf.geb/core) |
 | **Stardew Valley Food** | Stardew Valley food ported to Minecraft |
