@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://dev.tamkungz.me/image/tam_profile_image.png"
+    src=""
     width="88"
     alt="TamKungZ_"
   />
