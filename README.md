@@ -92,42 +92,6 @@ I like small, focused software with as little unnecessary complexity as possible
 
 </details>
 
----
-
-### Stack
-
-**Main**
-
-![Rust](https://img.shields.io/badge/Rust-000?style=flat-square\&logo=rust\&logoColor=fff)
-![Java](https://img.shields.io/badge/Java-000?style=flat-square\&logo=openjdk\&logoColor=fff)
-![C#](https://img.shields.io/badge/C%23-000?style=flat-square\&logo=csharp\&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-000?style=flat-square\&logo=python\&logoColor=fff)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square\&logo=typescript\&logoColor=fff)
-![C++](https://img.shields.io/badge/C++-000?style=flat-square\&logo=cplusplus\&logoColor=fff)
-
-**Tools & platforms**
-
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square\&logo=linux\&logoColor=fff)
-![Unity](https://img.shields.io/badge/Unity-000?style=flat-square\&logo=unity\&logoColor=fff)
-![Godot](https://img.shields.io/badge/Godot-000?style=flat-square\&logo=godotengine\&logoColor=fff)
-![Blender](https://img.shields.io/badge/Blender-000?style=flat-square\&logo=blender\&logoColor=fff)
-![React](https://img.shields.io/badge/React-000?style=flat-square\&logo=react\&logoColor=fff)
-![Astro](https://img.shields.io/badge/Astro-000?style=flat-square\&logo=astro\&logoColor=fff)
-
-<details>
-<summary><b>Other technologies I use</b></summary>
-
-<br>
-
-C · Kotlin · JavaScript · PHP · Lua · GDScript
-Unreal Engine · RPG Maker · Next.js · Vite · Tailwind CSS
-Figma · Clip Studio Paint · Live2D Cubism · Photoshop · Illustrator
-FL Studio · Ableton Live · Audacity · After Effects · Spine
-
-</details>
-
----
-
 ### Elsewhere
 
 **Development**
