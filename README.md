@@ -33,7 +33,9 @@ I mostly work around:
 
 **Game modding**, **Tool**, **Library**
 
-**Main Work**: Product-oriented Node.js Developer
+Main Work: 
+
+Product-oriented Node.js Developer
 
 ---
 
