@@ -31,9 +31,9 @@
 
 I mostly work around:
 
-**Game modding** · **Creator tools** · **Live2D** · **Game engines** · **Media tooling** · **Binary formats**
+**Game modding**, **Tool**, **Library**
 
-I like small, focused software with as little unnecessary complexity as possible.
+**Main Work**: Product-oriented Node.js Developer
 
 ---
 
