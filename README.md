@@ -52,6 +52,7 @@ Product-focused Node.js development
         <li><a href="https://github.com/TamKungZ/STOW"><b>STOW</b></a> — Experimental archive format</li>
         <li><a href="https://github.com/NowsMC/SnowsUtil"><b>SnowsUtil</b></a> — Low-allocation Java utilities</li>
         <li><a href="https://github.com/TamKungZ/Reverse1999SubTranslator"><b>R1999 Translator</b></a> — Reverse: 1999 translation overlay</li>
+        <li><a href="https://github.com/NowsMC/minecraft-avatar-chibi"><b>minecraft-avatar-chibi</b></a> — Render Minecraft skins as chibi pixel art</li>
       </ul>
     </td>
   </tr>
